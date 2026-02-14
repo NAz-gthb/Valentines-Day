@@ -1,0 +1,254 @@
+/* ====== RESET ====== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fff0f6;
+    color: #2b2b2b;
+    overflow-x: hidden;
+}
+
+/* ====== SECTIONS ====== */
+.section {
+    min-height: 100vh;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    text-align: center;
+    position: relative;
+}
+
+.section.active {
+    display: flex;
+}
+
+/* ====== TYPOGRAPHY ====== */
+.main-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 18px;
+    margin-bottom: 40px;
+    opacity: 0.8;
+}
+
+.question {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    margin-bottom: 60px;
+}
+
+.question span {
+    font-size: 48px;
+    color: #e75480;
+}
+
+/* ====== COLLAGE ====== */
+.collage {
+    position: relative;
+    width: 1100px;
+    height: 450px;
+    margin-bottom: 50px;
+}
+
+.photo {
+    width: 240px;
+    height: 320px;
+    object-fit: cover;
+    position: absolute;
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.18);
+    transition: transform 0.3s ease, z-index 0.3s ease;
+    z-index: 1;
+}
+
+.photo:hover {
+    transform: scale(1.08) rotate(0deg);
+    z-index: 10;
+    box-shadow: 0 25px 50px rgba(231, 84, 128, 0.4);
+}
+
+/* Разброс */
+.rotate1 { top: 40px; left: 0px; transform: rotate(-8deg); }
+.rotate2 { top: 20px; left: 380px; transform: rotate(6deg); }
+.rotate3 { top: 60px; left: 680px; transform: rotate(-6deg); }
+
+.rotate4 { top: 260px; left: 150px; transform: rotate(7deg); }
+.rotate5 { top: 300px; left: 500px; transform: rotate(-5deg); }
+.rotate6 { top: 300px; left: 850px; transform: rotate(8deg); }
+.rotate7 { top: 60px; left: 950px; transform: rotate(4deg); }
+
+/* ====== BUTTONS ====== */
+.btn {
+    padding: 20px 100px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    margin: 200px;
+    transition: all 0.3s ease;
+}
+
+.primary {
+    background: #e75480;
+    color: #fff0f6;
+}
+.btn.primary.top {
+    margin-top: 50px;
+}
+
+.primary:hover {
+    background: #d9436f;
+    transform: scale(1.05);
+}
+
+.yes {
+    background: #e75480;
+    color: white;
+}
+.blob.yes:hover {
+    transform: scale(1.08);
+}
+
+.no {
+    background: white;
+    border: 2px solid #e75480;
+    color: #e75480;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.buttons {
+    z-index: 20;
+}
+
+/* ====== SHAPES SECTION ====== */
+.shapes {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: 10;
+}
+
+.shape {
+    position: absolute;
+    width: 160px;
+    height: 160px;
+    overflow: hidden;
+    box-shadow: 0 15px 25px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease;
+}
+
+.shape img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Расположение фигур */
+.heart { top: 80px; left: 15%; }
+.star { top: 120px; right: 20%; }
+.blob { bottom: 320px; left: 25%; }
+.diamond { bottom: 120px; right: 25%; }
+.flower { top: 230px; left: 50%; }
+.flower_2 { top: 500px; left: 15%;}
+
+/* ====== CLIP PATH SHAPES ====== */
+
+/* Сердце */
+.heart {
+    clip-path: path("M80 30 C80 -10, 160 -10, 160 50 C160 90, 80 150, 80 150 C80 150, 0 90, 0 50 C0 -10, 80 -10, 80 30 Z");
+}
+
+.flower_2 {
+    clip-path: path("M80 30 C80 -10, 160 -10, 160 50 C160 90, 80 150, 80 150 C80 150, 0 90, 0 50 C0 -10, 80 -10, 80 30 Z");
+}
+
+/* Звезда */
+.star {
+    clip-path: polygon(
+        50% 0%, 
+        61% 35%, 
+        98% 35%, 
+        68% 57%, 
+        79% 91%, 
+        50% 70%, 
+        21% 91%, 
+        32% 57%, 
+        2% 35%, 
+        39% 35%
+    );
+}
+
+/* Blob */
+.blob {
+    border-radius: 50% 60% 40% 70% / 60% 40% 60% 50%;
+}
+
+/* Ромб */
+.diamond {
+    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+}
+
+/* Цветок */
+.flower {
+    border-radius: 50%;
+
+}
+
+/* Hover эффект */
+.shape:hover {
+    transform: scale(1.1);
+}
+/* ====== FINAL SECTION ====== */
+.final-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.final-text {
+    margin-bottom: 30px;
+    font-size: 18px;
+}
+
+.invite {
+    margin-top: 30px;
+}
+
+.hidden {
+    display: none;
+}
+
+.restaurant-link {
+    display: inline-block;
+    margin-top: 15px;
+    text-decoration: none;
+    color: white;
+    background: #e75480;
+    padding: 12px 24px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.restaurant-link:hover {
+    background: #d9436f;
+}
+
+
+h3 {
+    margin-top: -50px;
+    font-size: 12px;
+    color: #535353;
+}
